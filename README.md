@@ -18,7 +18,4 @@ This is a hands-on Power BI practice project focused on analysing credit card de
 - Creating multi-page dashboards
 - Using different chart types
 - Analysing customer segments
-- Presenting data through visual reports
-
-## Project Type
-Practice Project
+- Presenting data through visual report
